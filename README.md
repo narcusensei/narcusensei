@@ -7,7 +7,7 @@
         Langages  :  C, C#, Python
         Site Web  :  narcusensei.github.io
          Discord  :  discord.gg/mrUvBUKC23
-Éditeur de Texte  :  VSC & VS
+Éditeur de Code   :  VSC & VS
 ```
 <p align="center">
     <a href="https://discord.gg/The-Family" target="_blank">
