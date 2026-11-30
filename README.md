@@ -2,10 +2,11 @@
 
 # 💫 À Propos De Moi:
 ```
-              OS  :  Windows
-         Discord  :  discord.gg/mrUvBUKC23
+              OS  :  Windows & Linux
+              IA  :  Claude/Claude Code, Chat GPT, Gemini & Z AI/ZCode
         Langages  :  C, C#, Python
-        Site Web  :  soon
+        Site Web  :  narcusensei.github.io
+         Discord  :  discord.gg/mrUvBUKC23
 Éditeur de Texte  :  VSC & VS
 ```
 <p align="center">
